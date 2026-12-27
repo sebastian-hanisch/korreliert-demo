@@ -111,7 +111,7 @@ m4.metric("Bester grob korrelierter", f"{de(a.cce_min[0])} min", delta=f"{pct(r[
 
 st.plotly_chart(build_range(r), width="stretch", key="range_chart")
 st.caption("Jede Linie reicht vom besten bis zum schlechtesten Gleichgewicht der jeweiligen Sorte (Summe der Wartezeiten geteilt durch das Optimum). Reine Gleichgewichte sind korreliert (Verteilung auf eine Zuordnung), "
-           "korrelierte sind grob korreliert - die Mengen wachsen, deshalb wird das beste Ergebnis besser, das schlechteste schlechter.")
+           "korrelierte sind grob korreliert - die Mengen wachsen, deshalb wird das beste Ergebnis nicht schlechter und das schlechteste nicht besser.")
 
 gap_closed = (en["ne_cost_min"] - a.ce_min[0]) / max(en["ne_cost_min"] - a.opt, 1e-12)
 if a.ce_min[0] < en["ne_cost_min"] - 1e-9:
